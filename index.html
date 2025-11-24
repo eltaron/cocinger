@@ -1,0 +1,1248 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Codinger | Kids Coding Academy</title>
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/swiper@10/swiper-bundle.min.css"
+    />
+    <!-- Bootstrap 5 CSS -->
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+    <!-- FontAwesome 6 -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    />
+    <!-- Google Fonts (Poppins for modern look) -->
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <!-- ================= Navbar ================= -->
+    <header>
+      <nav class="navbar navbar-expand-lg navbar-light fixed-top">
+        <div class="container">
+          <!-- Logo Simulation (You should replace the text/icon with your <img>) -->
+          <a class="navbar-brand d-flex align-items-center gap-2" href="#">
+            <!-- Codinger Logo Simulation -->
+            <img src="logow.png" alt="Codinger Logo" width="140" />
+          </a>
+
+          <button
+            class="navbar-toggler"
+            type="button"
+            data-bs-toggle="collapse"
+            data-bs-target="#navbarNav"
+          >
+            <span class="navbar-toggler-icon"></span>
+          </button>
+
+          <div class="collapse navbar-collapse" id="navbarNav">
+            <ul class="navbar-nav ms-auto align-items-center">
+              <li class="nav-item">
+                <a class="nav-link active" href="#">Home</a>
+              </li>
+              <li class="nav-item"><a class="nav-link" href="#">Courses</a></li>
+              <li class="nav-item"><a class="nav-link" href="#">Games</a></li>
+              <li class="nav-item">
+                <a class="nav-link" href="#">About Us</a>
+              </li>
+              <!-- Auth Buttons -->
+              <li class="nav-item ms-lg-3">
+                <a href="#" class="btn btn-outline-primary btn-rounded me-2"
+                  >Log In</a
+                >
+              </li>
+              <li class="nav-item">
+                <a href="#" class="btn btn-primary btn-gradient btn-rounded"
+                  >Sign Up Free</a
+                >
+              </li>
+            </ul>
+          </div>
+        </div>
+      </nav>
+    </header>
+    <main>
+      <!-- ================= Hero Section ================= -->
+      <section class="hero-section d-flex align-items-center">
+        <div class="container">
+          <div class="row align-items-center gy-5">
+            <!-- Text Content -->
+            <div class="col-lg-6 hero-content">
+              <div class="badge-custom mb-3">
+                <i class="fa-solid fa-rocket me-2"></i>Future Skills
+              </div>
+              <h1 class="display-5 fw-bold mb-4">
+                Unlock Your Child’s <br />
+                <span class="typewriter-effect">Coding Superpower</span>
+              </h1>
+              <p class="lead text-muted mb-4">
+                Interactive lessons, fun games, and a safe community for kids to
+                learn Python, Scratch, and Web Development. Start building
+                today!
+              </p>
+              <div class="d-flex gap-3 flex-wrap">
+                <a
+                  href="#"
+                  class="btn btn-primary btn-gradient btn-lg btn-rounded shadow-sm"
+                >
+                  Explore Courses <i class="fa-solid fa-arrow-right ms-2"></i>
+                </a>
+              </div>
+
+              <div class="mt-5 d-flex align-items-center gap-3 trust-badge">
+                <div class="avatars">
+                  <!-- Placeholder avatars -->
+                  <img src="https://i.pravatar.cc/50?img=1" alt="Student" />
+                  <img src="https://i.pravatar.cc/50?img=5" alt="Student" />
+                  <img src="https://i.pravatar.cc/50?img=8" alt="Student" />
+                </div>
+                <div>
+                  <p class="m-0 fw-bold">1,000+ Happy Students</p>
+                  <small class="text-warning">
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                  </small>
+                </div>
+              </div>
+            </div>
+
+            <!-- Hero Visuals (Mimicking the Dashboard/Tablet look) -->
+            <div class="col-lg-6">
+              <div class="hero-visual-wrapper">
+                <!-- Background Blob -->
+                <div class="blob blob-1"></div>
+                <div class="blob blob-2"></div>
+
+                <!-- Main Card -->
+                <div class="main-card glass-card fade-in-up">
+                  <div
+                    class="card-header-mock d-flex justify-content-between align-items-center mb-3"
+                  >
+                    <div class="dots d-flex gap-1">
+                      <span class="dot bg-danger"></span>
+                      <span class="dot bg-warning"></span>
+                      <span class="dot bg-success"></span>
+                    </div>
+                    <div class="search-bar-mock">Search courses...</div>
+                  </div>
+                  <!-- Mock Content inside -->
+                  <div class="row g-3">
+                    <div class="col-12">
+                      <div class="mock-banner p-4 rounded-3 text-white">
+                        <h5>Intro to Python 🐍</h5>
+                        <div class="progress mt-2" style="height: 6px">
+                          <div
+                            class="progress-bar bg-warning"
+                            role="progressbar"
+                            style="width: 75%"
+                          ></div>
+                        </div>
+                      </div>
+                    </div>
+                    <div class="col-6">
+                      <div class="mock-item p-3 bg-light rounded-3">
+                        <i
+                          class="fa-solid fa-gamepad text-purple fs-4 mb-2"
+                        ></i>
+                        <h6 class="mb-0">Game Dev</h6>
+                      </div>
+                    </div>
+                    <div class="col-6">
+                      <div class="mock-item p-3 bg-light rounded-3">
+                        <i class="fa-brands fa-html5 text-orange fs-4 mb-2"></i>
+                        <h6 class="mb-0">Web Design</h6>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+
+                <!-- Floating Badges -->
+                <div class="floating-badge badge-1">
+                  <i class="fa-solid fa-trophy text-warning"></i> Level Up!
+                </div>
+                <div class="floating-badge badge-2">
+                  <i class="fa-solid fa-code text-primary"></i> Live Editor
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+      <!-- ================= About & Partners Integrated Section ================= -->
+      <section class="about-section position-relative overflow-hidden">
+        <!-- Background Decor Shapes -->
+        <div class="bg-shape shape-1"></div>
+        <div class="bg-shape shape-2"></div>
+
+        <div class="container position-relative z-2">
+          <div class="row align-items-center gy-5">
+            <!-- 1. Text Content -->
+            <div class="col-lg-6">
+              <div class="badge-custom bg-purple-light text-purple mb-3">
+                <i class="fa-solid fa-star me-2"></i> Who We Are
+              </div>
+              <h2 class="display-6 fw-bold mb-3 text-navy">
+                Empowering Future Innovators with
+                <span class="text-gradient">STEM™ Learning</span>
+              </h2>
+              <p class="text-muted lead fs-6 mb-4 lh-lg">
+                Codinger is a platform that offers programming and AI courses
+                for children aged <strong class="text-dark">6 to 18</strong> in
+                a fun, engaging, and easy way. Founded in 2023, we aim to bridge
+                the educational gap and empower children to face future
+                challenges across Egypt and the Middle East.
+              </p>
+
+              <!-- Highlights Grid -->
+              <div class="row g-3 mb-5">
+                <div class="col-sm-6">
+                  <div class="feature-box d-flex align-items-center gap-3">
+                    <div class="icon-box bg-green-light text-green">
+                      <i class="fa-solid fa-leaf"></i>
+                    </div>
+                    <div>
+                      <h6 class="mb-0 fw-bold">STEM™ Based</h6>
+                      <small class="text-muted">Structured System</small>
+                    </div>
+                  </div>
+                </div>
+                <div class="col-sm-6">
+                  <div class="feature-box d-flex align-items-center gap-3">
+                    <div class="icon-box bg-blue-light text-blue">
+                      <i class="fa-solid fa-earth-americas"></i>
+                    </div>
+                    <div>
+                      <h6 class="mb-0 fw-bold">MENA Region</h6>
+                      <small class="text-muted">Expanded Access</small>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- 2. Visual Asset (Image & Effects) -->
+            <div class="col-lg-6">
+              <div class="about-image-wrapper">
+                <!-- Main Image with Border Radius styling -->
+                <!-- using one of your links or a placeholder if link is broken -->
+                <img
+                  src="picto2.jpg"
+                  alt="About Codinger"
+                  class="img-fluid main-img shadow-lg"
+                />
+
+                <!-- Floating Card element -->
+                <div class="floating-info-card">
+                  <div class="d-flex align-items-center gap-2">
+                    <i class="fa-solid fa-check-circle text-success fs-4"></i>
+                    <div>
+                      <h6 class="m-0 fw-bold">Success Story</h6>
+                      <small class="text-muted">Founded 2023</small>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- 3. Integrated Partners Carousel (The Trust Bar) -->
+          <div class="partners-wrapper mt-5 pt-4">
+            <!-- Improved Title Section -->
+            <div class="text-center mb-4 position-relative">
+              <span
+                class="px-3 position-relative z-2 text-muted fw-bold ls-2 small text-uppercase"
+              >
+                Trusted by Educational Leaders
+              </span>
+              <!-- الخط الرمادي وراء العنوان -->
+              <div
+                class="position-absolute top-50 start-0 w-100 border-top z-1"
+              ></div>
+            </div>
+
+            <div class="partners-box bg-white rounded-4 border shadow-sm">
+              <div class="logos-slider-container">
+                <!-- Fade Overlay -->
+                <div class="slider-overlay-left"></div>
+                <div class="slider-overlay-right"></div>
+
+                <!-- Track -->
+                <div class="logos-track">
+                  <!-- Group 1: ضع صورك مرة واحدة هنا -->
+                  <div class="slide-group d-flex align-items-center">
+                    <img
+                      src="https://codinger.online/store/1/Picture10.jpg"
+                      alt="Partner"
+                    />
+                    <img
+                      src="https://codinger.online/store/1/Picture11.jpg"
+                      alt="Partner"
+                    />
+                    <img
+                      src="https://codinger.online/store/1/Picture12.jpg"
+                      alt="Partner"
+                    />
+                    <img
+                      src="https://codinger.online/store/1/Picture13.jpg"
+                      alt="Partner"
+                    />
+                    <img
+                      src="https://codinger.online/store/1/Picture14.jpg"
+                      alt="Partner"
+                    />
+                  </div>
+
+                  <!-- Group 2: نسخة طبق الأصل (للجعل الحركة لانهائية) -->
+                  <div class="slide-group d-flex align-items-center">
+                    <img
+                      src="https://codinger.online/store/1/Picture10.jpg"
+                      alt="Partner"
+                    />
+                    <img
+                      src="https://codinger.online/store/1/Picture11.jpg"
+                      alt="Partner"
+                    />
+                    <img
+                      src="https://codinger.online/store/1/Picture12.jpg"
+                      alt="Partner"
+                    />
+                    <img
+                      src="https://codinger.online/store/1/Picture13.jpg"
+                      alt="Partner"
+                    />
+                    <img
+                      src="https://codinger.online/store/1/Picture14.jpg"
+                      alt="Partner"
+                    />
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+      <!-- ================= Light Modern Courses Tracks ================= -->
+      <section
+        class="courses-light-section pt-5 position-relative overflow-hidden"
+      >
+        <!-- Decorative Background Elements (Blobs) -->
+        <div class="blob-bg blob-left"></div>
+        <div class="blob-bg blob-right"></div>
+
+        <div class="container position-relative z-2">
+          <!-- Header Section -->
+          <div class="text-center mb-5">
+            <span
+              class="badge bg-soft-primary text-primary px-3 py-2 rounded-pill fw-bold ls-1 mb-2"
+            >
+              <i class="fa-solid fa-layer-group me-1"></i> LEARNING TRACKS
+            </span>
+            <h2 class="display-5 fw-bold text-navy mb-3">
+              Master the
+              <span class="text-gradient-purple">Skills of Tomorrow</span>
+            </h2>
+            <p class="text-muted fs-5" style="max-width: 600px; margin: 0 auto">
+              We offer structured learning paths tailored for different ages and
+              interests.
+            </p>
+          </div>
+
+          <div class="row g-4 align-items-center">
+            <!-- 1. Featured Card (Rotated - Robotics & AI) -->
+            <div class="col-lg-5">
+              <div class="rotate-card-container">
+                <!-- Colorful Border Backing -->
+                <div class="card-backdrop"></div>
+
+                <div
+                  class="course-card-lg bg-white shadow-lg p-4 rounded-4 position-relative overflow-hidden h-100"
+                >
+                  <!-- Image at Top -->
+                  <div
+                    class="card-img-top-wrapper mb-3 rounded-4 overflow-hidden position-relative"
+                    style="height: 220px"
+                  >
+                    <img
+                      src="picto2.jpg"
+                      alt="Robotics"
+                      class="img-fluid w-100 h-100 object-fit-cover"
+                    />
+                    <div class="category-badge">
+                      <i class="fa-solid fa-fire"></i> Most Popular
+                    </div>
+                  </div>
+
+                  <!-- Content -->
+                  <div class="position-relative z-2">
+                    <h3 class="fw-bold text-navy mb-2">Robotics & AI</h3>
+                    <p class="text-muted small mb-3">
+                      Build intelligent robots using Python and modern hardware
+                      integration.
+                    </p>
+
+                    <!-- Distinctive Icons/Tags -->
+                    <div class="d-flex flex-wrap gap-2">
+                      <span class="pill-tag"
+                        ><i class="fa-brands fa-python text-success"></i>
+                        Python</span
+                      >
+                      <span class="pill-tag"
+                        ><i class="fa-solid fa-robot text-primary"></i>
+                        Arduino</span
+                      >
+                      <span class="pill-tag"
+                        ><i class="fa-solid fa-brain text-danger"></i> AI
+                        Logic</span
+                      >
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- 2. The Grid (Right Side) -->
+            <div class="col-lg-7">
+              <div class="row g-4">
+                <!-- Mobile App Dev (Full Width) -->
+                <div class="col-12">
+                  <div
+                    class="course-card-horiz bg-white shadow-sm rounded-4 p-4 d-flex align-items-center gap-4 position-relative overflow-hidden"
+                  >
+                    <!-- Distinctive Icon Box -->
+                    <div class="icon-box-3d bg-gradient-blue">
+                      <i class="fa-solid fa-mobile-screen"></i>
+                    </div>
+
+                    <div class="flex-grow-1 z-2">
+                      <h4 class="fw-bold text-navy mb-1">
+                        Mobile App Innovation
+                      </h4>
+                      <p class="text-muted small mb-2">
+                        Create real apps using block coding or code.
+                      </p>
+                      <div class="d-flex gap-2">
+                        <small class="fw-bold text-primary">FlutterFlow</small>
+                        <small class="text-muted">•</small>
+                        <small class="fw-bold text-primary">App Inventor</small>
+                      </div>
+                    </div>
+
+                    <!-- Faded Background Icon -->
+                    <i class="fa-solid fa-mobile bg-icon-faded"></i>
+                  </div>
+                </div>
+
+                <!-- Game Development -->
+                <div class="col-md-6">
+                  <div
+                    class="course-card-sm bg-white shadow-sm rounded-4 p-4 h-100 position-relative"
+                  >
+                    <div class="icon-box-3d bg-gradient-purple mb-3">
+                      <i class="fa-solid fa-gamepad"></i>
+                    </div>
+                    <h5 class="fw-bold text-navy">Game Design</h5>
+                    <ul class="list-unstyled small text-muted mb-0">
+                      <li class="mb-1">
+                        <i class="fa-solid fa-check text-success me-1"></i>
+                        Godot Engine
+                      </li>
+                      <li>
+                        <i class="fa-solid fa-check text-success me-1"></i>
+                        M-Block Games
+                      </li>
+                    </ul>
+                  </div>
+                </div>
+
+                <!-- Web & Security -->
+                <div class="col-md-6">
+                  <div
+                    class="course-card-sm bg-white shadow-sm rounded-4 p-4 h-100 position-relative"
+                  >
+                    <div class="icon-box-3d bg-gradient-teal mb-3">
+                      <i class="fa-solid fa-shield-halved"></i>
+                    </div>
+                    <h5 class="fw-bold text-navy">Web & Security</h5>
+                    <ul class="list-unstyled small text-muted mb-0">
+                      <li class="mb-1">
+                        <i class="fa-solid fa-check text-success me-1"></i>
+                        WordPress
+                      </li>
+                      <li>
+                        <i class="fa-solid fa-check text-success me-1"></i>
+                        Cybersecurity Fund.
+                      </li>
+                    </ul>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Footer Link -->
+          <div class="text-center mt-5">
+            <a
+              href="#"
+              class="text-decoration-none fw-bold fs-6 text-primary hover-arrow"
+            >
+              Explore All Categories
+              <i class="fa-solid fa-arrow-right ms-1 transition-icon"></i>
+            </a>
+          </div>
+        </div>
+      </section>
+      <!-- ================= Testimonials & Success Stories (Coverflow) ================= -->
+      <!-- ================= Premium 3D Slider Section ================= -->
+      <section
+        class="testimonials-section pt-5 position-relative overflow-hidden"
+        style="background-color: #fcfdfe"
+      >
+        <!-- NEW: Premium Decor Assets (Top Right) -->
+        <div
+          class="deco-wrapper position-absolute top-0 end-0 p-0 pe-lg-4 pt-lg-4 z-0 d-none d-lg-block"
+        >
+          <!-- Background Blob -->
+          <div class="blob-shape"></div>
+          <!-- Dotted Pattern -->
+          <div class="dots-grid"></div>
+          <!-- Floating Quote Icon Box -->
+          <div class="floating-quote-box glass-effect">
+            <i class="fa-solid fa-quote-right"></i>
+          </div>
+        </div>
+
+        <!-- Another Asset: Bottom Left Curve -->
+        <div class="position-absolute bottom-0 start-0 z-0 opacity-25">
+          <img
+            src="https://codinger.online/store/1/curve-shape.png"
+            style="width: 200px; transform: rotate(180deg)"
+            alt=""
+            onerror="this.style.display='none'"
+          />
+        </div>
+
+        <div class="container position-relative z-2 my-5">
+          <div class="row align-items-center">
+            <!-- LEFT CONTENT -->
+            <div
+              class="col-lg-4 pe-lg-5 text-center text-lg-start mb-5 mb-lg-0"
+            >
+              <div class="section-title-wrapper">
+                <div class="section-badge">
+                  <i class="fa-solid fa-trophy"></i> Success Stories
+                </div>
+                <h2 class="section-heading">
+                  Our Heroes <br />
+                  <span class="text-highlight">In Action</span>
+                </h2>
+                <p class="section-desc">
+                  Watch real applications and games developed by kids as young
+                  as 7 years old using our STEM curriculum.
+                </p>
+              </div>
+
+              <!-- Unified Navigation Buttons -->
+              <div
+                class="d-flex gap-3 justify-content-center justify-content-lg-start"
+              >
+                <!-- Note: The classes 'prev-btn' & 'next-btn' connect to your JS -->
+                <button class="nav-arrow-btn prev-btn">
+                  <i class="fa-solid fa-arrow-left"></i>
+                </button>
+                <button class="nav-arrow-btn next-btn">
+                  <i class="fa-solid fa-arrow-right"></i>
+                </button>
+              </div>
+            </div>
+
+            <!-- RIGHT SLIDER (Perfect Center Logic) -->
+            <div class="col-lg-8">
+              <div class="swiper-container-custom">
+                <div class="swiper myPerfectSwiper">
+                  <div class="swiper-wrapper">
+                    <!-- Slide 1 -->
+                    <div class="swiper-slide">
+                      <div class="video-poster-card">
+                        <video
+                          preload="none"
+                          class="vid-src lazy-video"
+                          poster="https://codinger.online/store/1/Picture10.jpg"
+                          controls
+                        >
+                          <source
+                            src="https://codinger.online/store/1/text-2.mp4"
+                            type="video/mp4"
+                          />
+                        </video>
+                        <div class="vid-info glass-effect">
+                          <i class="fa-brands fa-android text-success"></i>
+                          <span>Text App</span>
+                        </div>
+                      </div>
+                    </div>
+
+                    <!-- Slide 2 -->
+                    <div class="swiper-slide">
+                      <div class="video-poster-card">
+                        <video
+                          preload="none"
+                          class="vid-src lazy-video"
+                          poster="https://codinger.online/store/1/Picture12.jpg"
+                          controls
+                        >
+                          <source
+                            src="https://codinger.online/store/1/WhatsApp%20Video%202025-03-10%20at%2003.52.35_423e4d6d.mp4"
+                            type="video/mp4"
+                          />
+                        </video>
+                        <div class="vid-info glass-effect">
+                          <i class="fa-solid fa-gamepad text-warning"></i>
+                          <span>Arcade Game</span>
+                        </div>
+                      </div>
+                    </div>
+
+                    <!-- Slide 3 -->
+                    <div class="swiper-slide">
+                      <div class="video-poster-card">
+                        <video
+                          preload="none"
+                          class="vid-src lazy-video"
+                          poster="https://codinger.online/store/1/Picture14.jpg"
+                          controls
+                        >
+                          <source
+                            src="https://codinger.online/store/1/test1.mp4"
+                            type="video/mp4"
+                          />
+                        </video>
+                        <div class="vid-info glass-effect">
+                          <i class="fa-solid fa-robot text-info"></i>
+                          <span>AI Robot</span>
+                        </div>
+                      </div>
+                    </div>
+
+                    <!-- Slide 4 (Dummy for loop) -->
+                    <div class="swiper-slide">
+                      <div class="video-poster-card">
+                        <img
+                          src="https://codinger.online/store/1/Picture13.jpg"
+                          class="vid-src lazy-video"
+                          alt="Cert"
+                        />
+                        <div class="vid-info glass-effect">
+                          <i class="fa-solid fa-trophy text-danger"></i>
+                          <span>Awards</span>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+      <!-- ================= Intermediate CTA (Separate Section) ================= -->
+      <section class="inter-cta-section">
+        <div class="container">
+          <div class="inter-cta-box text-center">
+            <!-- Decoration -->
+            <div class="cta-pattern-circle"></div>
+            <i class="fa-solid fa-code cta-code-icon"></i>
+
+            <div class="position-relative z-2">
+              <span
+                class="badge bg-white text-navy bg-opacity-10 text-white border border-light border-opacity-25 px-3 py-2 rounded-pill mb-3"
+              >
+                🚀 Limitless Creativity
+              </span>
+              <h2 class="display-5 fw-bold mb-4">
+                Is your child ready to build the next <br />
+                <span style="color: #26c6da">Big Thing?</span>
+              </h2>
+              <p
+                class="text-white-50 lead mb-5 mx-auto"
+                style="max-width: 700px"
+              >
+                Join our free trial session. Let them try coding, build a small
+                game, and discover their passion in just 60 minutes.
+              </p>
+              <a
+                href="#"
+                class="btn btn-light rounded-pill px-5 py-3 fw-bold shadow hover-up"
+                style="color: var(--primary-navy)"
+              >
+                Start Free Trial
+              </a>
+            </div>
+          </div>
+        </div>
+      </section>
+      <!-- ================= Students Projects (Gaming Hub) ================= -->
+      <section class="projects-section pt-5 position-relative">
+        <div class="container my-5">
+          <!-- Section Header -->
+          <div class="row align-items-end mb-5">
+            <div class="col-lg-7">
+              <div class="section-title-wrapper text-center text-lg-start">
+                <div class="section-badge">
+                  <i class="fa-solid fa-gamepad"></i> Game Lab
+                </div>
+                <h2 class="section-heading">
+                  Explore Student <span class="text-highlight">Creations</span>
+                </h2>
+                <p class="section-desc mx-auto mx-lg-0">
+                  Check out the amazing games and animations coded by our young
+                  developers using Scratch, Python, and more!
+                </p>
+              </div>
+            </div>
+
+            <!-- [2] Unified Buttons (Placed Right) -->
+            <div class="col-lg-5 text-center text-lg-end">
+              <div class="d-inline-flex gap-3 mb-4 mb-lg-0">
+                <button class="nav-arrow-btn proj-prev-btn">
+                  <i class="fa-solid fa-arrow-left"></i>
+                </button>
+                <button class="nav-arrow-btn proj-next-btn">
+                  <i class="fa-solid fa-arrow-right"></i>
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <!-- The Projects Slider -->
+          <div class="swiper projectsSwiper">
+            <div class="swiper-wrapper">
+              <!-- Project Card 1: Frog Game -->
+              <div class="swiper-slide">
+                <div
+                  class="project-card rounded-4 overflow-hidden position-relative group cursor-pointer"
+                  onclick="openProjectModal('https://codinger.online/store/1/frog game.mp4', 'Frog Adventure', 'Scratch Game')"
+                >
+                  <!-- Video Thumbnail/Preview -->
+                  <video
+                    preload="none"
+                    muted
+                    playsinline
+                    class="card-video-bg lazy-video"
+                  >
+                    <source
+                      src="https://codinger.online/store/1/frog game.mp4#t=0.1"
+                      type="video/mp4"
+                    />
+                  </video>
+
+                  <!-- Overlay -->
+                  <div
+                    class="card-overlay d-flex flex-column justify-content-end p-4"
+                  >
+                    <div class="play-btn-pulse mb-3 mx-auto">
+                      <i class="fa-solid fa-play"></i>
+                    </div>
+                    <h5 class="text-white fw-bold mb-1">Frog Adventure</h5>
+                    <span
+                      class="badge bg-white text-dark w-fit mx-auto rounded-pill"
+                      >Scratch</span
+                    >
+                  </div>
+                </div>
+              </div>
+
+              <!-- Project Card 2: Fruit Game -->
+              <div class="swiper-slide">
+                <div
+                  class="project-card rounded-4 overflow-hidden position-relative group cursor-pointer"
+                  onclick="openProjectModal('https://codinger.online/store/1/fruit game.mp4', 'Fruit Ninja Clone', 'Python Game')"
+                >
+                  <video
+                    preload="none"
+                    muted
+                    playsinline
+                    class="card-video-bg lazy-video"
+                  >
+                    <source
+                      src="https://codinger.online/store/1/fruit game.mp4#t=0.1"
+                      type="video/mp4"
+                    />
+                  </video>
+                  <div
+                    class="card-overlay d-flex flex-column justify-content-end p-4"
+                  >
+                    <div class="play-btn-pulse mb-3 mx-auto">
+                      <i class="fa-solid fa-play"></i>
+                    </div>
+                    <h5 class="text-white fw-bold mb-1">Fruit Ninja Clone</h5>
+                    <span
+                      class="badge bg-warning text-dark w-fit mx-auto rounded-pill"
+                      >Python</span
+                    >
+                  </div>
+                </div>
+              </div>
+
+              <!-- Project Card 3: Maze Game -->
+              <div class="swiper-slide">
+                <div
+                  class="project-card rounded-4 overflow-hidden position-relative group cursor-pointer"
+                  onclick="openProjectModal('https://codinger.online/store/1/maze game.mp4', 'The Maze Runner', 'Block Coding')"
+                >
+                  <video
+                    preload="none"
+                    muted
+                    playsinline
+                    class="card-video-bg lazy-video"
+                  >
+                    <source
+                      src="https://codinger.online/store/1/maze game.mp4#t=0.1"
+                      type="video/mp4"
+                    />
+                  </video>
+                  <div
+                    class="card-overlay d-flex flex-column justify-content-end p-4"
+                  >
+                    <div class="play-btn-pulse mb-3 mx-auto">
+                      <i class="fa-solid fa-play"></i>
+                    </div>
+                    <h5 class="text-white fw-bold mb-1">The Maze Runner</h5>
+                    <span
+                      class="badge bg-info text-white w-fit mx-auto rounded-pill"
+                      >Block Coding</span
+                    >
+                  </div>
+                </div>
+              </div>
+
+              <!-- Project Card 4: Jumping Ant -->
+              <div class="swiper-slide">
+                <div
+                  class="project-card rounded-4 overflow-hidden position-relative group cursor-pointer"
+                  onclick="openProjectModal('https://codinger.online/store/1/jumping ant.mp4', 'Jumping Ant', 'Arcade Game')"
+                >
+                  <video
+                    preload="none"
+                    muted
+                    playsinline
+                    class="card-video-bg lazy-video"
+                  >
+                    <source
+                      src="https://codinger.online/store/1/jumping ant.mp4#t=0.1"
+                      type="video/mp4"
+                    />
+                  </video>
+                  <div
+                    class="card-overlay d-flex flex-column justify-content-end p-4"
+                  >
+                    <div class="play-btn-pulse mb-3 mx-auto">
+                      <i class="fa-solid fa-play"></i>
+                    </div>
+                    <h5 class="text-white fw-bold mb-1">Jumping Ant</h5>
+                    <span
+                      class="badge bg-success text-white w-fit mx-auto rounded-pill"
+                      >Arcade</span
+                    >
+                  </div>
+                </div>
+              </div>
+
+              <!-- Add more slides if needed (Duplicate Logic) -->
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ================= 1. FAQ Section (Accordion) ================= -->
+      <section
+        class="faq-section py-5 mb-3 position-relative overflow-hidden bg-white"
+      >
+        <!-- Floating Elements -->
+        <div class="question-mark q-1">
+          <i class="fa-solid fa-question"></i>
+        </div>
+        <div class="question-mark q-2">
+          <i class="fa-solid fa-question"></i>
+        </div>
+
+        <div class="container my-5">
+          <div class="row gy-5 align-items-start">
+            <!-- Left: Intro & Image -->
+            <div class="col-lg-5 pe-lg-5">
+              <span
+                class="badge bg-soft-purple text-purple px-3 py-2 rounded-pill fw-bold mb-3 border"
+              >
+                <i class="fa-solid fa-life-ring me-2"></i>Help Center
+              </span>
+              <h2 class="display-6 fw-bold text-navy mb-4">
+                Frequently Asked <br />
+                <span class="text-gradient-purple">Questions</span>
+              </h2>
+              <p class="text-muted lead fs-6 mb-4">
+                Have questions? We're here to help. If you don't find your
+                answer here, chat with our support team.
+              </p>
+              <a href="#" class="btn btn-outline-dark rounded-pill px-4 fw-bold"
+                >Contact Support</a
+              >
+
+              <!-- Decorative Graphic (CSS only) -->
+              <div
+                class="mt-5 p-4 rounded-4 bg-light text-center border d-none d-lg-block"
+              >
+                <i
+                  class="fa-solid fa-comments fa-3x text-secondary mb-3 opacity-50"
+                ></i>
+                <p class="small text-muted mb-0">Typical reply time: 5 mins</p>
+              </div>
+            </div>
+
+            <!-- Right: Accordion Items -->
+            <div class="col-lg-7">
+              <div class="accordion custom-accordion" id="faqAccordion">
+                <!-- Item 1 -->
+                <div
+                  class="accordion-item shadow-sm border-0 mb-3 rounded-4 overflow-hidden"
+                >
+                  <h2 class="accordion-header">
+                    <button
+                      class="accordion-button fw-bold text-navy collapsed"
+                      type="button"
+                      data-bs-toggle="collapse"
+                      data-bs-target="#faq1"
+                    >
+                      <span class="me-3 icon-wrapper"
+                        ><i class="fa-solid fa-child-reaching"></i
+                      ></span>
+                      What is the suitable age for courses?
+                    </button>
+                  </h2>
+                  <div
+                    id="faq1"
+                    class="accordion-collapse collapse"
+                    data-bs-parent="#faqAccordion"
+                  >
+                    <div class="accordion-body text-muted lh-lg">
+                      Our curriculum is tailored for children aged
+                      <strong>6 to 18 years</strong>. We have beginner blocks
+                      (Scratch) for ages 6-9, and text-based coding (Python,
+                      Web) for ages 10+.
+                    </div>
+                  </div>
+                </div>
+
+                <!-- Item 2 -->
+                <div
+                  class="accordion-item shadow-sm border-0 mb-3 rounded-4 overflow-hidden"
+                >
+                  <h2 class="accordion-header">
+                    <button
+                      class="accordion-button fw-bold text-navy"
+                      type="button"
+                      data-bs-toggle="collapse"
+                      data-bs-target="#faq2"
+                      aria-expanded="true"
+                    >
+                      <span class="me-3 icon-wrapper"
+                        ><i class="fa-solid fa-laptop-code"></i
+                      ></span>
+                      Do students need a high-end PC?
+                    </button>
+                  </h2>
+                  <div
+                    id="faq2"
+                    class="accordion-collapse collapse show"
+                    data-bs-parent="#faqAccordion"
+                  >
+                    <div class="accordion-body text-muted lh-lg">
+                      No, a basic laptop or computer with a stable internet
+                      connection is enough. Tablets are also supported for our
+                      junior courses (Scratch & Mobile Apps).
+                    </div>
+                  </div>
+                </div>
+
+                <!-- Item 3 -->
+                <div
+                  class="accordion-item shadow-sm border-0 mb-3 rounded-4 overflow-hidden"
+                >
+                  <h2 class="accordion-header">
+                    <button
+                      class="accordion-button fw-bold text-navy collapsed"
+                      type="button"
+                      data-bs-toggle="collapse"
+                      data-bs-target="#faq3"
+                    >
+                      <span class="me-3 icon-wrapper"
+                        ><i class="fa-solid fa-language"></i
+                      ></span>
+                      Is the instruction in Arabic or English?
+                    </button>
+                  </h2>
+                  <div
+                    id="faq3"
+                    class="accordion-collapse collapse"
+                    data-bs-parent="#faqAccordion"
+                  >
+                    <div class="accordion-body text-muted lh-lg">
+                      We use a hybrid approach. The explanation is in
+                      <strong>Arabic</strong> to ensure understanding, but all
+                      coding terms and interfaces are taught in
+                      <strong>English</strong> to prepare students for the
+                      global market.
+                    </div>
+                  </div>
+                </div>
+
+                <!-- Item 4 -->
+                <div
+                  class="accordion-item shadow-sm border-0 mb-3 rounded-4 overflow-hidden"
+                >
+                  <h2 class="accordion-header">
+                    <button
+                      class="accordion-button fw-bold text-navy collapsed"
+                      type="button"
+                      data-bs-toggle="collapse"
+                      data-bs-target="#faq4"
+                    >
+                      <span class="me-3 icon-wrapper"
+                        ><i class="fa-solid fa-certificate"></i
+                      ></span>
+                      Do you offer certificates?
+                    </button>
+                  </h2>
+                  <div
+                    id="faq4"
+                    class="accordion-collapse collapse"
+                    data-bs-parent="#faqAccordion"
+                  >
+                    <div class="accordion-body text-muted lh-lg">
+                      Yes! Upon completing any course and its final project,
+                      students receive an accredited digital certificate from
+                      Codinger Academy.
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ================= Video Modal (Pop-up) ================= -->
+      <div
+        class="modal fade"
+        id="projectVideoModal"
+        tabindex="-1"
+        aria-hidden="true"
+      >
+        <div class="modal-dialog modal-dialog-centered modal-lg">
+          <div
+            class="modal-content bg-dark text-white border-0 rounded-4 overflow-hidden"
+          >
+            <div
+              class="modal-header border-bottom border-secondary position-relative"
+            >
+              <div>
+                <h5 class="modal-title fw-bold" id="modalProjectTitle">
+                  Project Title
+                </h5>
+                <small class="text-muted" id="modalProjectCategory"
+                  >Category</small
+                >
+              </div>
+              <button
+                type="button"
+                class="btn-close btn-close-white position-absolute top-50 end-0 translate-middle-y me-3"
+                data-bs-dismiss="modal"
+                aria-label="Close"
+              ></button>
+            </div>
+            <div class="modal-body p-0" style="background: black">
+              <!-- Video Element inside Modal -->
+              <video
+                preload="none"
+                id="modalVideoPlayer"
+                controls
+                class="w-100 h-100 d-block"
+                style="max-height: 500px; object-fit: contain"
+              >
+                <source src="" type="video/mp4" />
+                Your browser does not support video tag.
+              </video>
+            </div>
+          </div>
+        </div>
+      </div>
+    </main>
+    <!-- ================= Integrated Footer & Newsletter ================= -->
+    <footer class="footer-section position-relative">
+      <!-- Decoration Asset: Background Code Pattern -->
+      <div class="footer-bg-pattern opacity-10"></div>
+      <!-- Decoration Asset: Glowing Blob -->
+      <div class="footer-glow-blob"></div>
+
+      <!-- ================= Floating Newsletter ================= -->
+      <div class="newsletter-wrapper position-relative z-3">
+        <div class="container">
+          <div
+            class="newsletter-card rounded-5 p-4 p-md-5 shadow-2xl d-flex flex-wrap align-items-center justify-content-between position-relative overflow-hidden"
+          >
+            <!-- Decorative Icon Asset -->
+            <i
+              class="fa-regular fa-envelope-open position-absolute newsletter-bg-icon"
+            ></i>
+
+            <!-- Text -->
+            <div class="col-lg-6 mb-4 mb-lg-0 position-relative z-2">
+              <div class="d-flex align-items-center gap-3 mb-2">
+                <span
+                  class="icon-circle-sm bg-gradient-teal text-white shadow-sm"
+                >
+                  <i class="fa-solid fa-bell"></i>
+                </span>
+                <h3 class="fw-bold text-white mb-0">Stay Updated!</h3>
+              </div>
+              <p class="text-white-50 mb-0 ms-lg-1">
+                Join our community to get coding tips & exclusive offers.
+              </p>
+            </div>
+
+            <!-- Input Form -->
+            <div class="col-lg-5 position-relative z-2">
+              <div
+                class="input-group newsletter-input-group rounded-pill p-1 bg-white-glass"
+              >
+                <input
+                  type="email"
+                  class="form-control border-0 bg-transparent text-white ps-4"
+                  placeholder="Email address..."
+                />
+                <button
+                  class="btn btn-gradient rounded-pill px-4 fw-bold text-white shadow-md transition-all"
+                >
+                  Subscribe
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- ================= Footer Content ================= -->
+      <div class="container footer-content-container">
+        <div class="row gy-5 justify-content-between">
+          <!-- Brand Info -->
+          <div class="col-lg-4 col-md-6">
+            <a
+              class="navbar-brand d-flex align-items-center gap-2 mb-4"
+              href="#"
+            >
+              <img src="logo.png" alt="codinger logo" width="150" />
+            </a>
+            <p class="footer-text-muted lh-lg mb-4">
+              The ultimate academy to empower the next generation. Learning
+              programming is now interactive, fun, and STEM-based.
+            </p>
+            <div class="social-icons-wrapper d-flex gap-2">
+              <a href="#" class="social-btn"
+                ><i class="fa-brands fa-facebook-f"></i
+              ></a>
+              <a href="#" class="social-btn"
+                ><i class="fa-brands fa-twitter"></i
+              ></a>
+              <a href="#" class="social-btn"
+                ><i class="fa-brands fa-linkedin-in"></i
+              ></a>
+              <a href="#" class="social-btn"
+                ><i class="fa-brands fa-instagram"></i
+              ></a>
+            </div>
+          </div>
+
+          <!-- Quick Links 1 -->
+          <div class="col-lg-2 col-md-3 col-6">
+            <h5
+              class="text-white fw-bold mb-4 position-relative d-inline-block footer-heading"
+            >
+              Platform
+            </h5>
+            <ul class="list-unstyled">
+              <li><a href="#" class="footer-link">Browse Courses</a></li>
+              <li><a href="#" class="footer-link">Mentorship</a></li>
+              <li><a href="#" class="footer-link">Live Editor</a></li>
+              <li><a href="#" class="footer-link">Pricing Plans</a></li>
+            </ul>
+          </div>
+
+          <!-- Quick Links 2 -->
+          <div class="col-lg-2 col-md-3 col-6">
+            <h5
+              class="text-white fw-bold mb-4 position-relative d-inline-block footer-heading"
+            >
+              Resources
+            </h5>
+            <ul class="list-unstyled">
+              <li><a href="#" class="footer-link">Documentation</a></li>
+              <li><a href="#" class="footer-link">Blog for Parents</a></li>
+              <li><a href="#" class="footer-link">Success Stories</a></li>
+              <li><a href="#" class="footer-link">Help Center</a></li>
+            </ul>
+          </div>
+
+          <!-- Contact Info -->
+          <div class="col-lg-3 col-md-12">
+            <h5
+              class="text-white fw-bold mb-4 position-relative d-inline-block footer-heading"
+            >
+              Get in Touch
+            </h5>
+            <ul class="list-unstyled">
+              <li class="mb-3 d-flex gap-3 align-items-start text-white-50">
+                <i class="fa-solid fa-location-dot mt-1 text-gradient-icon"></i>
+                <span>123 Innovation Park, Silicon Valley, CA, USA</span>
+              </li>
+              <li class="mb-3 d-flex gap-3 align-items-center text-white-50">
+                <i class="fa-solid fa-envelope text-gradient-icon"></i>
+                <span>support@codinger.com</span>
+              </li>
+              <li class="mb-3 d-flex gap-3 align-items-center text-white-50">
+                <i class="fa-solid fa-phone text-gradient-icon"></i>
+                <span>+1 (555) 123-4567</span>
+              </li>
+            </ul>
+          </div>
+        </div>
+
+        <div
+          class="footer-bottom mt-5 pt-4 pb-4 text-center border-top border-secondary border-opacity-10"
+        >
+          <p class="text-white-50 mb-0 small">
+            &copy; 2024 Codinger Inc. All rights reserved.
+            <span class="mx-2">|</span>
+            <a href="#" class="text-white-50 text-decoration-none">Privacy</a>
+            &bull;
+            <a href="#" class="text-white-50 text-decoration-none">Terms</a>
+          </p>
+        </div>
+      </div>
+    </footer>
+    <script src="https://cdn.jsdelivr.net/npm/swiper@10/swiper-bundle.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="js/script.js"></script>
+  </body>
+</html>
